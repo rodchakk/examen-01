@@ -33,7 +33,7 @@ const useDiscountCalculator = () => {
     const campos = [precio1, precio2, precio3, precio4, precio5];
     for (let i = 0; i < campos.length; i++) {
       if (!esNumeroValido(campos[i])) {
-        setMensaje(`⚠️ Revisa el Producto ${i + 1}: debe ser número ≥ 0.`);
+        setMensaje(`Revisa el Producto ${i + 1}: debe ser número ≥ 0.`);
         return;
       }
     }
@@ -49,7 +49,7 @@ const useDiscountCalculator = () => {
     setPorcentaje(porc);
     setDescuento(fmt(desc));
     setTotal(fmt(tot));
-    setMensaje("✅ Cálculo realizado.");
+    setMensaje("Cálculo realizado.");
   };
 
   const Limpiar = () => {
